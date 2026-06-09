@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "A new difficulty mode, that is more difficult than hardcore",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": 101
+  }
+}
